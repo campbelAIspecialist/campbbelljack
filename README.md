@@ -108,16 +108,16 @@ cutting-edge ML projects at scale.
 
 ## 📫 Connect With Me
 
-[
+
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-Campbell%20Jack-0077B5?style=flat-square&logo=linkedin)
 
-](https://linkedin.com/in/campbelljack)
-[
+(https://linkedin.com/in/campbelljack)
+
 
 ![Email](https://img.shields.io/badge/Email-campbelljack%40gmail.com-D44638?style=flat-square&logo=gmail)
 
-](mailto:campbelljack@gmail.com)
+(mailto:campbelljack@gmail.com)
 
 ---
 
